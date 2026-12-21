@@ -22,8 +22,8 @@ README nie wczytuje się nigdy.
 
 | Co | Adres |
 | --- | --- |
-| Jaskinia (nowa, pień decyzji) | https://github.com/Jozzpoly/Jaskinia |
-| Jaskinia (stara, codzienne okno właściciela) | https://github.com/Jozzpoly/Jozz-Cave-Workbench |
+| Jaskinia (ta, której używa właściciel) | https://github.com/Jozzpoly/Jaskinia |
+| Jaskinia (stara, miara wyglądu) | https://github.com/Jozzpoly/Jozz-Cave-Workbench |
 | Medium | https://github.com/Jozzpoly/Shared-Work-Medium-Lab |
 | Feniks Studio | https://github.com/Jozzpoly/Feniks-Studio |
 | Coopege | https://github.com/Jozzpoly/Coopege |
